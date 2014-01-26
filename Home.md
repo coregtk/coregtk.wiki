@@ -33,3 +33,5 @@ Developers:
 -----------
 
 For developers wishing to "get started" with CoreGTK, they are encouraged to read the developers pages at: http://www.coregtk.org
+
+For developers wanting to help out with CoreGTK, please start by reading over the [Style Guide](https://github.com/coregtk/coregtk/wiki/Style-Guide).
