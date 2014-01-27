@@ -7,11 +7,11 @@ CoreGTK is an Objective-C language binding for the GTK+ widget toolkit. CoreGTK 
 Building & Installing CoreGTK:
 ---------------------------
 
-CoreGTK is built on top of the GNUstep or Foundation libraries. You will need a compatible Objective-C compiler, runtime and foundation library. On Debian/Ubuntu, this can be done using:
+CoreGTK is built on top of the GNUstep or Foundation libraries. You will need a compatible Objective-C compiler, runtime and foundation library. On Mac you should have all of the libraries you need once you install Xcode. On Windows you can download the libraries from [GNUstep directly](http://www.gnustep.org). On Debian/Ubuntu, this can be done using:
 
     apt-get install gcc gnustep-core-devel
 
-You will also need to install the gtk-2 development headers. On Debian/Ubuntu, this can be done using:
+You will also need to install the gtk-2 development headers. On Mac you can use [MacPorts](http://www.macports.org/). On Windows you can download them from the [GTK+ project directly](http://www.gtk.org/). On Debian/Ubuntu, this can be done using:
 
     apt-get install libgtk2.0-dev
 
@@ -32,6 +32,6 @@ On Windows run:
 Developers:
 -----------
 
-For developers wishing to "get started" with CoreGTK, they are encouraged to read the developers pages at: http://www.coregtk.org
+For developers wishing to "get started" with CoreGTK, they are encouraged to read the [Getting Started](https://github.com/coregtk/coregtk/wiki/Getting-Started).
 
 For developers wanting to help out with CoreGTK, please start by reading over the [Style Guide](https://github.com/coregtk/coregtk/wiki/Style-Guide).
