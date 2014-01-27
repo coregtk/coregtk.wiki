@@ -35,3 +35,5 @@ Developers:
 For developers wishing to "get started" with CoreGTK, they are encouraged to read the [Getting Started](https://github.com/coregtk/coregtk/wiki/Getting-Started).
 
 For developers wanting to help out with CoreGTK, please start by reading over the [Style Guide](https://github.com/coregtk/coregtk/wiki/Style-Guide).
+
+Please see [Thank You](https://github.com/coregtk/coregtk/wiki/Thank-You) for more.
