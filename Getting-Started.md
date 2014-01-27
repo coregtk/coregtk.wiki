@@ -155,3 +155,30 @@ The same program written in CoreGTK and Objective-C code:
 		[CGTK mainQuit];
 	}
 	@end
+
+You can also use CGTKBuilder to load an xml export from GLADE:
+---------------------------
+    CGTKBuilder *builder = [[CGTKBuilder alloc] init];
+    if(![builder addFromFile:@"test.glade"])
+    {
+        NSLog(@"Error loading GUI file");
+        return 1;
+    }
+
+    [CGTKBuilder setDebug:YES];
+
+    NSDictionary *dic = [[NSDictionary alloc] initWithObjectsAndKeys:
+                     [CGTKCallbackData withObject:[CGTK class] andSEL:@selector(mainQuit)], @"endMainLoop",
+                     [CGTKCallbackData withObject:[HelloWorld class] andSEL:@selector(hello)], @"on_button2_clicked",
+                     [CGTKCallbackData withObject:[HelloWorld class] andSEL:@selector(hello)], @"on_button1_activate",
+                     nil];
+
+    [builder connectSignalsToObjects:dic];
+
+    CGTKWidget *w = [builder getWidgetWithName:@"window1"];
+    if(w != nil)
+    {
+        [w showAll];
+    }
+
+    [builder release];
