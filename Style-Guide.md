@@ -2,8 +2,8 @@ In general the following formats will be used when wrapping the Gtk+ libraries.
 
 A quick note about version numbers:
 ---------------------------
-* In order to quickly tell what version of GTK+ the CoreGTK release targets the versioning scheme includes the wrapped GTK+ version number.
-* For example if the currently supported GTK+ version is 2.24 then the first release of CoreGTK will be 2.24.0 and the second will be 2.24.1 and so on.
+* In order to quickly tell which version of GTK+ the CoreGTK release targets the versioning scheme includes the wrapped GTK+ version number.
+* For example if the currently supported GTK+ version is 2.24 then the first release of CoreGTK targetting that will be 2.24.0 and the second will be 2.24.1 and so on.
 
 Always prefer Objective-C Foundation types:
 ---------------------------
