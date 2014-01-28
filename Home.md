@@ -32,7 +32,7 @@ On Windows run:
 Developers:
 -----------
 
-For developers wishing to "get started" with CoreGTK, they are encouraged to read the [Getting Started](https://github.com/coregtk/coregtk/wiki/Getting-Started).
+For developers wishing to "get started" with CoreGTK, they are encouraged to read the [Getting Started](https://github.com/coregtk/coregtk/wiki/Getting-Started) and [FAQ](https://github.com/coregtk/coregtk/wiki/FAQ).
 
 For developers wanting to help out with CoreGTK, please start by reading over the [Style Guide](https://github.com/coregtk/coregtk/wiki/Style-Guide).
 
