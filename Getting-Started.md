@@ -182,3 +182,21 @@ You can also use CGTKBuilder to load an xml export from GLADE:
     }
 
     [builder release];
+
+Fall back to regular old C if you need/want to:
+---------------------------
+
+    // Use it as an Objective-C CoreGTK object!
+    CGTKWindow *cWindow = [[CGTKWindow alloc] initWithGtkWindowType:GTK_WINDOW_TOPLEVEL];
+
+    // Or as a C GTK+ window!
+    GtkWindow *gWindow = [cWindow WINDOW];
+
+    // Or even as a C GtkWidget!
+    GtkWidget *gWidget = [cWindow WIDGET];
+
+    // This...
+    [cWindow show];
+
+    // ...is the same as this:
+    gtk_widget_show([cWindow WIDGET]);
