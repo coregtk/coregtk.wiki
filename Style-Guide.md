@@ -19,3 +19,7 @@ Convert Gtk+ new functions to Objective-C init methods:
 CoreGTK is meant to be a very thin wrapper:
 ---------------------------
 * Rather than convert the Gtk+ properties to Objective-C properties, the Objective-C wrapped should simply implementation the original setters and getters
+
+Misc:
+---------------------------
+* We use tabs not spaces
