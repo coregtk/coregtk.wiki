@@ -3,12 +3,13 @@ In general the following formats will be used when wrapping the Gtk+ libraries.
 A quick note about version numbers:
 ---------------------------
 * In order to quickly tell which version of GTK+ the CoreGTK release targets the versioning scheme includes the wrapped GTK+ version number.
-* For example if the currently supported GTK+ version is 2.24 then the first release of CoreGTK targetting that will be 2.24.0 and the second will be 2.24.1 and so on.
+* For example if the currently supported GTK+ version is 3.10 then the first release of CoreGTK targetting that will be 3.10.0 and the second will be 3.10.1 and so on.
 
-Always prefer Objective-C Foundation types:
+Prefer Objective-C Foundation types where it makes sense:
 ---------------------------
-* Given a Gtk+ function that takes a gint as a parameter the wrapped version should replace the gint with an NSNumber instead.
-* Most g-types can be handled this way. For example gchar maps to NSString, gboolean maps to BOOL, gdouble maps to NSNumber, etc.
+* Given a Gtk+ function that takes a primitive type, like a gint, as a parameter the CoreGTK version should maintain this type for speed and ease of use.
+* For some types it is beneficial to use OpenStep classes instead of the Gtk+ types. For example rather than using a gchar* use an NSString.
+* Many g-types can be handled this way. For example gchar* maps to NSString, gboolean maps to BOOL, etc.
 
 Convert Gtk+ new functions to Objective-C init methods:
 ---------------------------
