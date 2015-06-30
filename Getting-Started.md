@@ -100,23 +100,23 @@ The same program written in CoreGTK and Objective-C code:
 	{
 		NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 		
-    /* We could use also CGTKWidget but then we would need to cast */
-    CGTKWindow *window;
-    CGTKButton *button;
+    	/* We could use also CGTKWidget but then we would need to cast */
+    	CGTKWindow *window;
+    	CGTKButton *button;
 	
-    /* This is called in all GTK applications. Arguments are parsed
-    * from the command line and are returned to the application. */
-    [CGTK autoInitWithArgc:argc andArgv:argv];
+    	/* This is called in all GTK applications. Arguments are parsed
+    	* from the command line and are returned to the application. */
+    	[CGTK autoInitWithArgc:argc andArgv:argv];
 	
-    /* Create a new window */
-    window = [[CGTKWindow alloc] initWithGtkWindowType:GTK_WINDOW_TOPLEVEL];
+    	/* Create a new window */
+    	window = [[CGTKWindow alloc] init:GTK_WINDOW_TOPLEVEL];
 	
-    /* Here we connect the "destroy" event to a signal handler in the HelloWorld class */
-    [CGTKSignalConnector connectGpointer:[window WIDGET] withSignal:@"destroy" 
-        toTarget:[HelloWorld class] withSelector:@selector(destroy) andData:NULL];
+    	/* Here we connect the "destroy" event to a signal handler in the HelloWorld class */
+		[CGTKSignalConnector connectGpointer:[window WIDGET] withSignal:@"destroy"
+	toTarget:[HelloWorld class] withSelector:@selector(destroy) andData:NULL];
 	
-    /* Sets the border width of the window */
-    [window setBorderWidth: [NSNumber numberWithInt:10]];
+		/* Sets the border width of the window */
+		[window setDefaultSizeWithWidth:400 andHeight:300];
 		
 		/* Creates a new button with the label "Hello World" */
 		button = [[CGTKButton alloc] initWithLabel:@"Hello World"];
@@ -159,7 +159,7 @@ The same program written in CoreGTK and Objective-C code:
 You can also use CGTKBuilder to load an xml export from GLADE:
 ---------------------------
     CGTKBuilder *builder = [[CGTKBuilder alloc] init];
-    if(![builder addFromFile:@"test.glade"])
+    if(![builder addFromFileWithFilename:@"test.glade" andErr:NULL] == 0)
     {
         NSLog(@"Error loading GUI file");
         return 1;
@@ -173,9 +173,10 @@ You can also use CGTKBuilder to load an xml export from GLADE:
                      [CGTKCallbackData withObject:[HelloWorld class] andSEL:@selector(hello)], @"on_button1_activate",
                      nil];
 
-    [builder connectSignalsToObjects:dic];
+    /* CGTKBaseBuilder is a helper class to maps GLADE signals to Objective-C code */
+	[CGTKBaseBuilder connectSignalsToObjectsWithBuilder:builder andSignalDictionary:dic];
 
-    CGTKWidget *w = [builder getWidgetWithName:@"window1"];
+    CGTKWidget *w = [CGTKBaseBuilder getWidgetFromBuilder:builder withName:@"window1"];
     if(w != nil)
     {
         [w showAll];
@@ -187,16 +188,16 @@ Fall back to regular old C if you need/want to:
 ---------------------------
 
     // Use it as an Objective-C CoreGTK object!
-    CGTKWindow *cWindow = [[CGTKWindow alloc] initWithGtkWindowType:GTK_WINDOW_TOPLEVEL];
+    CGTKWindow *window = [[CGTKWindow alloc] init:GTK_WINDOW_TOPLEVEL];
 
     // Or as a C GTK+ window!
-    GtkWindow *gWindow = [cWindow WINDOW];
+    GtkWindow *cWindow = [window WINDOW];
 
     // Or even as a C GtkWidget!
-    GtkWidget *gWidget = [cWindow WIDGET];
+    GtkWidget *cWidget = [window WIDGET];
 
     // This...
-    [cWindow show];
+    [window show];
 
     // ...is the same as this:
-    gtk_widget_show([cWindow WIDGET]);
+    gtk_widget_show([window WIDGET]);
