@@ -46,6 +46,9 @@ For developers wishing to "get started" with CoreGTK, they are encouraged to rea
 
 For developers wanting to help out with CoreGTK, please start by reading over the [Style Guide](https://github.com/coregtk/coregtk/wiki/Style-Guide).
 
-Please see [Thank You](https://github.com/coregtk/coregtk/wiki/Thank-You) for more.
+Miscellaneous:
+--------------
 
-[Your donations are much appreciated!](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=YGP4LXR2XWJWA&lc=CA&item_name=CoreGTK&currency_code=CAD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
+* Project News can be found [here](https://github.com/coregtk/coregtk/wiki/News).
+* Please see [Thank You](https://github.com/coregtk/coregtk/wiki/Thank-You) for more.
+* [Your donations are much appreciated!](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=YGP4LXR2XWJWA&lc=CA&item_name=CoreGTK&currency_code=CAD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
