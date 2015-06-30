@@ -87,12 +87,12 @@ The same program written in CoreGTK and Objective-C code:
 	#import <gtk/gtk.h>
 	
 	@interface HelloWorld : NSObject
-	/* This is a callback function. The data arguments are ignored
-	 * in this example. More on callbacks below. */
-	+(void)hello;
+		/* This is a callback function. The data arguments are ignored
+	 	* in this example. More on callbacks below. */
+		+(void)hello;
 
-	/* Another callback */
-	+(void)destroy;
+		/* Another callback */
+		+(void)destroy;
 	@end
 
 	@implementation HelloWorld
