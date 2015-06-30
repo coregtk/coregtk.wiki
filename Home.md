@@ -17,9 +17,13 @@ CoreGTK is built on top of the GNUstep or Foundation libraries. You will need a 
 
     apt-get install gcc gnustep-core-devel
 
-You will also need to install the gtk-2 development headers. On Mac you can use [MacPorts](http://www.macports.org/). On Windows you can download them from the [GTK+ project directly](http://www.gtk.org/). On Debian/Ubuntu, this can be done using:
+Depending on the version of CoreGTK you will also need to install either the gtk-2 or gtk-3 development headers. On Mac you can use [MacPorts](http://www.macports.org/). On Windows you can download them from the [GTK+ project directly](http://www.gtk.org/). On Debian/Ubuntu, this can be done using:
 
     apt-get install libgtk2.0-dev
+
+or
+
+    apt-get install libgtk-3-dev
 
 The build will vary depending on platform.
 
