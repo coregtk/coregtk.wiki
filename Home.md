@@ -15,7 +15,7 @@ Building & Installing CoreGTK:
 
 CoreGTK is built on top of the GNUstep or Foundation libraries. You will need a compatible Objective-C compiler, runtime and foundation library. On Mac you should have all of the libraries you need once you install Xcode and X.org. On Windows you can download the libraries from [GNUstep directly](http://www.gnustep.org). On Debian/Ubuntu, this can be done using:
 
-    apt-get install gcc gnustep-core-devel
+    apt-get install clang gnustep-core-devel
 
 Depending on the version of CoreGTK you will also need to install either the gtk-2 or gtk-3 development headers. On Mac you can use [MacPorts](http://www.macports.org/). On Windows you can download them from the [GTK+ project directly](http://www.gtk.org/). On Debian/Ubuntu, this can be done using:
 
