@@ -13,3 +13,7 @@ It supports it now!
 Does CoreGTK still support GTK+ 2.x?
 ---------------------------
 No, this version is no longer supported.
+
+Does CoreGTK support Automatic Reference Counting (ARC)?
+---------------------------
+No, CoreGTK currently does not support ARC.
