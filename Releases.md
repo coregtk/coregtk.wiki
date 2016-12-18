@@ -1,1 +1,0 @@
-* [2.24.0 (August 4, 2014)](https://github.com/coregtk/coregtk/releases/tag/v2.24.0)
